@@ -1,0 +1,12 @@
+{
+  "name": "my-setup",
+  "displayName": "My Setup",
+  "description": "Personal global rules, Lean Starter workspace docs standard, SessionStart context detector, and workflow skills (init-workspace, handoff, pr-helper).",
+  "logo": "assets/logo.png",
+  "repository": "https://github.com/mystiiii/my-setup",
+  "suggestedPrompts": [
+    "Initialize this workspace with the Lean Starter docs/ suite and AGENTS.md",
+    "Wrap up this session with a handoff summary and next steps",
+    "Draft a clean PR description and commit message from my current git diff"
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "workspace-context-detector": {
+    "SessionStart": [
+      {
+        "type": "command",
+        "command": "python3 ./scripts/session-start.py",
+        "timeout": 5
+      }
+    ]
+  }
+}
